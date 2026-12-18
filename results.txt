@@ -1,0 +1,7 @@
+Train 1010, validation 337, test 450, cutoff 0.63
+Model                  | Accepted | Accuracy | Errors
+Logistic regression    | 450/450 | 96.89% | 14
+SVM noise=0            | 450/450 | 98.44% | 7
+Review policy 0        | 432/450 | 99.31% | 3
+SVM noise=0.25         | 450/450 | 95.33% | 21
+Review policy 0.25     | 418/450 | 96.17% | 16
